@@ -12,6 +12,7 @@ Single-Cell and Spatial Transcriptomics ｜ Somatic Mutation Detection and Linea
 - 2026.10 - now <br>
 Post-Doc., Training in Dr. Sanja Vickovic Group (@[UU](https://www.uu.se/en/contact-and-organisation/organisation?query=X39%3A164) and @[NYGC](https://www.vickovictechinnovation.com/ourteam)) <br>
 **IGP, Uppsala University, Sweden** <br>
+**Tech innovation lab, New York Genome Center, America** <br>
 Major: Spatial Transcriptomics
 - 2023.11 - 2026.09 <br>
 Post-Doc., Training in Dr. Claudia Kutter Group (@[KI](https://ki.se/en/research/research-areas-centres-and-networks/research-groups/regulatory-transcriptomics-kutter-group#tab-staff-and-contact))<br>
