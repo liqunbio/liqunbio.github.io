@@ -2,7 +2,7 @@
 <div class="publications">
   <p> # These authors contributed to this work equally <br> * Corresponding author </p>
   <ol class="bibliography">
-     <li style="margin-bottom: 1rem;">
+    <li style="margin-bottom: 1rem;">
       <div class="pub-row">
         <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
           <img src="assets/img/2026_FIG_SAAS.png" class="teaser img-fluid z-depth-1">
