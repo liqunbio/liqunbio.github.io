@@ -22,13 +22,38 @@
       </li>
       <br>
       <li>
+       <div class="pub-row">
+          <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+             <img src="assets/img/2026_FIG_SAAS.png" class="teaser img-fluid z-depth-1">
+             <abbr class="badge">Functional & Integrative Genomics</abbr>
+          </div>
+          <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+             <div class="title"><a href="https://link.springer.com/article/10.1007/s10142-026-02159-6" target="_blank">Large-scale RNA-seq analysis reveals widespread sex-biased alternative splicing associated with sexual dimorphism in mammals</a></div>
+             <div class="author">Li H#, Zhang Y, Meng Y, Li J, Zhang S, Ren H, Wan T, Yu Y*, <strong>Li Q*</strong></div>
+             <div class="periodical"><strong><em>Functional & Integrative Genomics</em></strong>, 2026</div>
+             <div class="links">
+                <a href="assets/publication/2026_FIG_SAAS.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PubMed</a>
+                <strong><i style="color:#e74d3c">Article</i></strong>
+             </div>
+          </div>
+       </div>
+      </li>
+      <br>
+      <li>
          <div class="pub-row">
             <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
                <img src="assets/img/2023_GB_denovo.png" class="teaser img-fluid z-depth-1">
                <abbr class="badge">Genome Biology</abbr>
             </div>
             <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-               <div class="title"><a href="https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-02894-0" target="_blank">Large-scale analysis of <i>de novo</i> mutations identifies risk genes for female infertility characterized by oocyte and early embryo defects</a></div>
+               <div class="title"><a href="https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-02894-0
+        
+        
+        
+        
+        
+        " target="_blank">Large-scale analysis of <i>de novo</i> mutations identifies risk genes for female infertility characterized by oocyte and early embryo defects</a></div>
                <div class="author"><strong>Li Q</strong>#, Zhao L#, Zeng Y#, Kuang Y#, Guan Y#, Chen B#, Xu S, Tang B, Wu L, Mao X, Sun X, Shi J, Xu P, Diao F, Xue S, Bao S, Meng  Q, Yuan P, Wang W, Ma N, Song D, Xu B, Dong J, Mu J, Zhang Z, Fan H, Gu H, Li Q, He L, Jin L, Wang L*, Sang Q*</div>
                <div class="periodical"><strong><em>Genome Biology</em></strong>, 2023</div>
                <div class="links">
@@ -48,7 +73,13 @@
                <abbr class="badge">EMBO Molecular Medicine</abbr>
             </div>
             <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-               <div class="title"><a href="https://www.embopress.org/doi/full/10.15252/emmm.202217177" target="_blank">Bi-allelic pathogenic variants in PABPC1L cause oocyte maturation arrest and female infertility</a></div>
+               <div class="title"><a href="https://www.embopress.org/doi/full/10.15252/emmm.202217177
+        
+        
+        
+        
+        
+        " target="_blank">Bi-allelic pathogenic variants in PABPC1L cause oocyte maturation arrest and female infertility</a></div>
                <div class="author">Wang W#, Guo J#, Shi J#, <strong>Li Q#</strong>, Chen B, Pan Z, Qu R, Fu J, Shi R, Xue X, Mu J, Zhang Z, Wu T, Wang W, Zhao L, Li Q, He L, Sun X, Sang Q, Lin G*, Wang L*</div>
                <div class="periodical"><strong><em>EMBO Molecular Medicine</em></strong>, 2023</div>
                <div class="links">
